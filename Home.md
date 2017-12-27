@@ -1,5 +1,4 @@
-# Welcome to  the helloworld wiki!
-## Web Developer Bootcamp Syllabus
+# Web Developer Bootcamp Syllabus
 
 1. Course Basics
 2. Introduction to Front End
